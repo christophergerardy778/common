@@ -1,0 +1,8 @@
+export default {
+  semi: true,
+  bracketSpacing: true,
+  endOfLine: "lf",
+  trailingComma: "es5",
+  useTabs: false,
+  tabWidth: 2,
+};
