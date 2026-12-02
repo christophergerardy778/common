@@ -1,5 +1,6 @@
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+
 import eslint from "@eslint/js";
 import checkFile from "eslint-plugin-check-file";
 import prettierRecommended from "eslint-plugin-prettier/recommended";
