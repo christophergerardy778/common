@@ -1,6 +1,6 @@
 {
   "name": "@christophergerardy778/common",
-  "version": "1.3.7",
+  "version": "1.3.9",
   "description": "Shared schemas and project configuration presets",
   "repository": {
     "type": "git",
@@ -79,6 +79,7 @@
   },
   "dependencies": {
     "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "pino": "^10.4.0",
     "uuid": "^14.0.3",
     "zod": "^4.6.7"
   }

@@ -15,3 +15,14 @@ export const RESPONSE = {
 } as const;
 
 export type ResponseCode = (typeof RESPONSE)[keyof typeof RESPONSE];
+
+export type HttpErrorStatus =
+  | typeof RESPONSE.BAD_REQUEST
+  | typeof RESPONSE.UNAUTHORIZED
+  | typeof RESPONSE.FORBIDDEN
+  | typeof RESPONSE.NOT_FOUND
+  | typeof RESPONSE.CONFLICT
+  | typeof RESPONSE.UNPROCESSABLE_ENTITY
+  | typeof RESPONSE.TOO_MANY_REQUESTS
+  | typeof RESPONSE.INTERNAL_SERVER_ERROR
+  | typeof RESPONSE.SERVICE_UNAVAILABLE;
